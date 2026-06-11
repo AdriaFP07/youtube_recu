@@ -1,478 +1,469 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>
-            Youtube.com Clone
-        </title>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="styles/general.css">
-        <link rel="stylesheet" href="styles/header.css">
-        <link rel="stylesheet" href="styles/video.css">
-        <link rel="stylesheet" href="styles/sidebar.css">
-    </head>
-    <body>
-        <header class="header">
-            <div class="left-section">
-                <img class="hamburger-logo" src="icons/hamburger-menu.svg">
-                <img class="youtube-logo" src="icons/youtube-logo.svg">
-            </div>
-            <div class="middle-section">
-                <input class="search-bar" type="text" placeholder="Search">
-                <button class="search-button">
-                    <img class="search-icon" src="icons/search.svg">
-                    <div class="tooltip">Search</div>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    <link rel="stylesheet" href="estils/all.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-start">
+            <button class="back-button" title="Atrás">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"></path></svg>
+            </button>
+            <button class="guide-button" title="Guía">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M20 5H4a1 1 0 000 2h16a1 1 0 100-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Z"></path></svg>
+            </button>
+            <button class="logo-button" title="Página de inicio de YouTube">
+                <div class="ytSpecAvatarShapeImageOverlays ytSpecAvatarShapeImage"></div>
+            </button>
+        </div>
+
+        <div class="header-center">
+            <div class="search-container">
+                <form class="search-form" action="#">
+                    <input class="search-input" type="text" placeholder="Buscar" aria-label="Buscar">
+                </form>
+                <button class="search-btn" aria-label="Buscar">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M11 2a9 9 0 105.641 16.01.966.966 0 00.152.197l3.5 3.5a1 1 0 101.414-1.414l-3.5-3.5a1 1 0 00-.197-.153A8.96 8.96 0 0020 11a9 9 0 00-9-9Zm0 2a7 7 0 110 14 7 7 0 010-14Z"></path></svg>
                 </button>
-                <button class="voice-search-button">
-                    <img class="voice-search-icon" src="icons/voice-search-icon.svg">
-                    <div class="tooltip">Search with your voice</div>
-                </button>
             </div>
-            <div class="right-section">
-                <div class="upload-icon-container">
-                    <img class="upload-icon" src="icons/upload.svg">
-                    <div class="tooltip">Create</div>
+            <button class="voice-search-btn" aria-label="Haz búsquedas por voz" title="Haz búsquedas por voz">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M18.063 14.5a1 1 0 111.73 1A8.998 8.998 0 0113 19.942V22a1 1 0 11-2 0v-2.058A8.999 8.999 0 014.206 15.5l.866-.5.865-.5a7.002 7.002 0 0012.125 0ZM12 1a5 5 0 015 5v5a5 5 0 01-10 0V6a5 5 0 015-5ZM4.572 14.134a1 1 0 011.365.366l-1.731 1a1 1 0 01.366-1.366ZM12 3a3 3 0 00-3 3v5a3 3 0 106 0V6a3 3 0 00-3-3Z"></path></svg>
+            </button>
+        </div>
+
+        <div class="header-end">
+            <button class="create-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M12 3a1 1 0 00-1 1v7H4a1 1 0 000 2h7v7a1 1 0 002 0v-7h7a1 1 0 000-2h-7V4a1 1 0 00-1-1Z"></path></svg>
+                <span>Crear</span>
+            </button>
+            <button class="notifications-btn" aria-label="Notificaciones" title="Notificaciones">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M16 19a4 4 0 11-8 0H4.765C3.21 19 2.25 17.304 3.05 15.97l1.806-3.01A1 1 0 005 12.446V8a7 7 0 0114 0v4.446c0 .181.05.36.142.515l1.807 3.01c.8 1.333-.161 3.029-1.716 3.029H16ZM12 3a5 5 0 00-5 5v4.446a3 3 0 01-.428 1.543L4.765 17h14.468l-1.805-3.01A3 3 0 0117 12.445V8a5 5 0 00-5-5Zm-2 16a2 2 0 104 0h-4Z"></path></svg>
+            </button>
+            <button class="user-menu-btn" aria-label="Menú de la cuenta">
+                <img class="user-avatar" src="logo-canals/my-channel.jpg" alt="Avatar">
+            </button>
+        </div>
+    </header>
+
+    <aside class="guide">
+        <div class="guide-section">
+            <a href="/" class="guide-entry active">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="m11.485 2.143-8 4.8-2 1.2a1 1 0 001.03 1.714L3 9.567V20a2 2 0 002 2h5v-8h4v8h5a2 2 0 002-2V9.567l.485.29a1 1 0 001.03-1.714l-2-1.2-8-4.8a1 1 0 00-1.03 0Z"/></svg>
                 </div>
-                <div class="youtube-apps-icon-container">
-                    <img class="youtube-apps-icon" src="icons/youtube-apps.svg">
-                    <div class="tooltip">Youtube apps</div>
+                <span class="guide-entry-text">Inicio</span>
+            </a>
+        </div>
+
+        <div class="guide-section">
+            <a href="/shorts" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="m13.467 1.19-8 4.7a5 5 0 00-.255 8.46 5 5 0 005.32 8.462l8-4.7a5 5 0 00.258-8.462 5 5 0 001.641-6.464l-.12-.217a5 5 0 00-6.844-1.78m5.12 2.79a2.999 2.999 0 01-1.067 4.107l-1.327.78a1 1 0 00.096 1.775l.943.423a3 3 0 01.288 5.323l-8 4.7a3 3 0 01-3.039-5.173l1.327-.78a1 1 0 00-.097-1.775l-.942-.423a3 3 0 01-.288-5.323l8-4.7a3 3 0 014.106 1.066ZM15 12l-5-3v6l5-3Z"/></svg>
                 </div>
-                <div class="notifications-icon-container">
-                    <img class="notifications-icon" src="icons/notifications.svg">
-                    <div class="notifications-count">3</div>
-                    <div class="tooltip">Notifications</div>
+                <span class="guide-entry-text">Shorts</span>
+            </a>
+            <a href="/feed/subscriptions" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M18 1H6a2 2 0 00-2 2h16a2 2 0 00-2-2Zm3 4H3a2 2 0 00-2 2v13a2 2 0 002 2h18a2 2 0 002-2V7a2 2 0 00-2-2ZM3 20V7h18v13H3Zm13-6.5L10 10v7l6-3.5Z"/></svg>
                 </div>
-                <img class="current-user-picture-icon" src="channel-pictures/my-channel.jpg">
+                <span class="guide-entry-text">Suscripciones</span>
+            </a>
+        </div>
+
+        <div class="guide-section">
+            <div class="guide-section-title">Tú</div>
+            <a href="/feed/history" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M8.76 1.487a11 11 0 11-7.54 12.706 1 1 0 011.96-.4 9 9 0 0014.254 5.38A9 9 0 0016.79 4.38 9 9 0 004.518 7H7a1 1 0 010 2H1V3a1 1 0 012 0v2.678a11 11 0 015.76-4.192ZM12 6a1 1 0 00-1 1v5.58l.504.288 3.5 2a1 1 0 10.992-1.736L13 11.42V7a1 1 0 00-1-1Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Historial</span>
+            </a>
+            <a href="/feed/playlists" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M16 15.395a.5.5 0 01.762-.426L22.5 18.5l-5.738 3.531a.5.5 0 01-.762-.425v-6.212ZM14 19H4a1 1 0 110-2h10v2Zm6-8a1 1 0 110 2H4a1 1 0 110-2h16Zm0-6a1 1 0 110 2H4a1 1 0 010-2h16Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Listas de reproducción</span>
+            </a>
+            <a href="https://studio.youtube.com/channel/UCSdUgT7LUyZz5hJUZeet72A/videos" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M21 3H3a2 2 0 00-2 2v14a2 2 0 002 2h18a2 2 0 002-2V5a2 2 0 00-2-2ZM3 19V5h18v14H3Zm13-7L9.5 8v8l6.5-4Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Mis vídeos</span>
+            </a>
+            <a href="/playlist?list=WL" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm0 2a9 9 0 110 18.001A9 9 0 0112 3Zm0 3a1 1 0 00-1 1v5.565l.485.292 3.33 2a1 1 0 001.03-1.714L13 11.435V7a1 1 0 00-1-1Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Ver más tarde</span>
+            </a>
+            <a href="/playlist?list=LL" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M9.221 1.795a1 1 0 011.109-.656l1.04.173a4 4 0 013.252 4.784L14 9h4.061a3.664 3.664 0 013.576 2.868A3.68 3.68 0 0121 14.85l.02.087A3.815 3.815 0 0120 18.5v.043l-.01.227a2.82 2.82 0 01-.135.663l-.106.282A3.754 3.754 0 0116.295 22h-3.606l-.392-.007a12.002 12.002 0 01-5.223-1.388l-.343-.189-.27-.154a2.005 2.005 0 00-.863-.26l-.13-.004H3.5a1.5 1.5 0 01-1.5-1.5V12.5A1.5 1.5 0 013.5 11h1.79l.157-.013a1 1 0 00.724-.512l.063-.145 2.987-8.535Zm-1.1 9.196A3 3 0 015.29 13H4v4.998h1.468a4 4 0 011.986.528l.27.155.285.157A10 10 0 0012.69 20h3.606c.754 0 1.424-.483 1.663-1.2l.03-.126a.819.819 0 00.012-.131v-.872l.587-.586c.388-.388.577-.927.523-1.465l-.038-.23-.02-.087-.21-.9.55-.744A1.663 1.663 0 0018.061 11H14a2.002 2.002 0 01-1.956-2.418l.623-2.904a2 2 0 00-1.626-2.392l-.21-.035-2.71 7.741Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Vídeos que me gustan</span>
+            </a>
+        </div>
+
+        <div class="guide-section">
+            <div class="guide-section-title">Explorar</div>
+            <a href="/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M11 2.766v10.99a4.5 4.5 0 101.994 3.976L13 17.5V9.2l5.485 3.292A1 1 0 0020 11.634V6.966a1 1 0 00-.485-.857l-7-4.2A1 1 0 0011 2.766Zm2 4.102V4.533l5 3v2.335l-5-3ZM8.5 15a2.5 2.5 0 110 5.001A2.5 2.5 0 018.5 15Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Música</span>
+            </a>
+            <a href="/feed/storefront?bp=ogUCKAU%3D" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M20 3H4a3 3 0 00-2.587 1.485l-.001.003-.01.015-.072.133-.037.077a3.046 3.046 0 00-.264.869l-.002.011-.011.1-.005.063-.005.06A3.004 3.004 0 001 6v12a3 3 0 003 3h16a3 3 0 003-3V6a3 3 0 00-3-3ZM4 5h1.986l2 2-2 2H3v-.686L4.313 7 3.04 5.725A1 1 0 014 5Zm13.315 2-2-2h3.67l2 2-2 2h-3.67l2-2ZM8.815 7l-2-2h3.672l2 2-2 2H8.815l2-2ZM3 18v-7h18v7a1 1 0 01-1 1H4a1 1 0 01-1-1Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Películas</span>
+            </a>
+            <a href="/channel/UC4R8DWoMoI7CAwX8_LjQHig" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M4.222 4.223a11 11 0 000 15.555 1 1 0 101.414-1.414 9 9 0 010-12.727 1 1 0 10-1.414-1.414Zm13.79.353a1 1 0 000 1.414 8.5 8.5 0 010 12.022 1 1 0 001.413 1.414 10.501 10.501 0 000-14.85 1 1 0 00-1.413 0Zm-2.83 2.827a1 1 0 000 1.414 4.501 4.501 0 010 6.365 1.001 1.001 0 001.414 1.414 6.5 6.5 0 000-9.193 1 1 0 00-1.415 0Zm-7.78 0a6.5 6.5 0 000 9.194 1 1 0 001.415-1.415 4.5 4.5 0 010-6.364 1.001 1.001 0 00-1.415-1.415ZM12 10a2 2 0 100 4 2 2 0 000-4Z"/></svg>
+                </div>
+                <span class="guide-entry-text">En directo</span>
+            </a>
+            <a href="/gaming" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M15.97 2.615 12 4.998 8.03 2.615a2 2 0 00-2.06 0l-5 3A2 2 0 000 7.33v7.34a2 2 0 00.97 1.715l10 6c.634.38 1.426.38 2.06 0l10-6A1.998 1.998 0 0024 14.67V7.33a2 2 0 00-.97-1.715l-5-3a2 2 0 00-2.06 0ZM12 7.33l5-3 5 3v7.34l-10 6-10-6V7.33l5-3 5 3ZM7 7.5a1 1 0 00-1 1v1.502H4.5a1 1 0 000 2H6V13.5a1 1 0 102 0v-1.498h1.5a1 1 0 000-2H8V8.5a1 1 0 00-1-1Zm11.5 1.502a1.5 1.5 0 100 3 1.5 1.5 0 000-3Zm-4 2a1.5 1.5 0 100 3 1.5 1.5 0 000-3Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Videojuegos</span>
+            </a>
+            <a href="/channel/UCYfdidRxbB8Qhf0Nx7ioOYw" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M23 17V3H1v14a4 4 0 004 4h14a4 4 0 004-4ZM3 17V5h18v12a2 2 0 01-2 2H5a2 2 0 01-2-2ZM18 7H6a1 1 0 000 2h12a1 1 0 100-2Zm0 4h-3a1 1 0 000 2h3a1 1 0 000-2Zm-7 0H6a1 1 0 00-1 1v4a1 1 0 001 1h5a1 1 0 001-1v-4a1 1 0 00-1-1Zm-4 4v-2h3v2H7Zm11 0h-3a1 1 0 000 2h3a1 1 0 000-2Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Noticias</span>
+            </a>
+            <a href="/channel/UCEgdi0XIXXZ-qJOFPf4JSKw" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M17.5 1h-11A1.5 1.5 0 005 2.5V4H2a1 1 0 00-1 1v3a5 5 0 004.669 4.987 7.01 7.01 0 004.72 3.826l-2.926 4.655A1 1 0 008.31 23h7.38a1 1 0 00.847-1.532l-2.927-4.657a7.01 7.01 0 004.72-3.824A5 5 0 0023 8V5a1 1 0 00-1-1h-3V2.5A1.5 1.5 0 0017.5 1ZM7 10V3h10v7a5 5 0 11-10 0ZM3 8V6h2v4c0 .283.017.565.052.845A3 3 0 013 8Zm16 2V6h2v2a3 3 0 01-2.053 2.845c.034-.277.052-.559.053-.845Zm-8.88 11L12 18.008 13.88 21h-3.76Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Deportes</span>
+            </a>
+            <a href="/channel/UCtFRv9O2AHqOZjjynzrv-xg" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M16 18a2 2 0 01-2 2h-4a2 2 0 01-2-2v-1.07a8 8 0 118 0V18Zm-1.002-2.802a6 6 0 10-5.997 0l.999.578V18h4v-2.224l.998-.578Zm-1.584 7.216A2 2 0 0014 21h-4a2 2 0 003.414 1.414Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Aprendizaje</span>
+            </a>
+            <a href="/podcasts" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M12 1a10 10 0 00-8.66 15 1 1 0 001.732-1 8 8 0 1113.856 0 1 1 0 001.732 1A10 10 0 0012 1Zm0 5a4 4 0 00-4 4v4a4 4 0 003 3.874V20h-1a1 1 0 000 2h4a1 1 0 000-2h-1v-2.126A4 4 0 0016 14v-4a4 4 0 00-4-4Zm0 2a2 2 0 012 2v4a2 2 0 01-4 0v-4a2 2 0 012-2Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Pódcasts</span>
+            </a>
+        </div>
+
+        <div class="guide-section">
+            <div class="guide-section-title">Más de YouTube</div>
+            <a href="/premium" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><g><path fill="#FF0033" d="M21.58,7.19c-0.23-0.86-0.91-1.54-1.77-1.77C18.25,5,12,5,12,5S5.75,5,4.19,5.42C3.33,5.65,2.65,6.33,2.42,7.19C2,8.75,2,12,2,12s0,3.25,0.42,4.81c0.23,0.86,0.91,1.54,1.77,1.77C5.75,19,12,19,12,19s6.25,0,7.81-0.42c0.86-0.23,1.54-0.91,1.77-1.77C22,15.25,22,12,22,12S22,8.75,21.58,7.19z"></path><polygon fill="#FFFFFF" points="10,15 15,12 10,9"></polygon></g></svg>
+                </div>
+                <span class="guide-entry-text">YouTube Premium</span>
+            </a>
+            <a href="https://studio.youtube.com/" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><g><path fill="#FF0033" d="M11.13,1.21c0.48-0.28,1.26-0.28,1.74,0l8.01,4.64c0.48,0.28,0.87,0.97,0.87,1.53v9.24c0,0.56-0.39,1.25-0.87,1.53l-8.01,4.64c-0.48,0.28-1.26,0.28-1.74,0l-8.01-4.64c-0.48-0.28-0.87-0.97-0.87-1.53V7.38c0-0.56,0.39-1.25,0.87-1.53L11.13,1.21z"></path><polygon fill="#FFFFFF" points="10,15 15,12 10,9"></polygon><path fill="#FFFFFF" d="M12,6c0.11,0,0.19,0.03,0.21,0.04l4.89,2.82c0.05,0.03,0.14,0.2,0.14,0.37v5.67c0,0.17-0.09,0.34-0.14,0.37l-4.9,2.83c-0.03,0.01-0.1,0.04-0.21,0.04c-0.11,0-0.19-0.03-0.21-0.04l-4.9-2.83c-0.05-0.03-0.15-0.2-0.15-0.37V9.24c0-0.17,0.1-0.34,0.14-0.37l4.9-2.83C11.82,6.03,11.89,6,12,6 M12,5c-0.25,0-0.51,0.06-0.71,0.18L6.39,8C5.99,8.23,5.75,8.77,5.75,9.24v5.67c0,0.47,0.24,1,0.64,1.24l4.9,2.83c0.2,0.12,0.46,0.18,0.71,0.18c0.25,0,0.51-0.06,0.71-0.18l4.9-2.83c0.41-0.24,0.64-0.77,0.64-1.24V9.24c0-0.47-0.23-1-0.64-1.24l-4.9-2.82C12.51,5.06,12.26,5,12,5L12,5z"></path></g></svg>
+                </div>
+                <span class="guide-entry-text">YouTube Studio</span>
+            </a>
+            <a href="https://music.youtube.com/" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><g><circle fill="#FF0033" cx="12" cy="12" r="11"></circle><path fill="#FFFFFF" d="M12,6.25c3.17,0,5.75,2.58,5.75,5.75s-2.58,5.75-5.75,5.75S6.25,15.17,6.25,12S8.83,6.25,12,6.25 M12,5.25c-3.73,0-6.75,3.02-6.75,6.75s3.02,6.75,6.75,6.75s6.75-3.02,6.75-6.75S15.73,5.25,12,5.25L12,5.25z"></path><polygon fill="#FFFFFF" points="10,15 15,12 10,9"></polygon></g></svg>
+                </div>
+                <span class="guide-entry-text">YouTube Music</span>
+            </a>
+            <a href="https://www.youtubekids.com/" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><g><path fill="#FF0033" d="M22.64,13.2c-0.01-1.04-0.62-5.98-0.9-6.74c-0.19-0.5-0.58-1.4-1.31-1.95c-0.94-0.7-1.7-0.83-2.68-0.85C17.06,3.64,6.12,5.03,4.79,5.51C3.8,5.88,3.03,6.35,2.42,6.95c-0.99,0.98-1.18,1.93-1.02,3.6c0.14,1.52,0.85,6.55,1.21,7.59c0.39,1.15,1.11,2.03,2.3,2.16c3.62,0.39,4.48-1.6,12.9-1.58c2.55,0.01,3.82-1.11,4.35-2.08C22.77,15.49,22.65,13.99,22.64,13.2z"></path><path fill="#FFFFFF" d="M15.28,11.85c-0.03,0.02-0.05,0.03-0.08,0.05c-0.21,0.14-0.42,0.28-0.63,0.43c-0.49,0.33-3.33,2.26-3.33,2.26c-0.24,0.18-0.7,0.47-0.87,0.38c-0.17-0.09-0.23-0.72-0.27-1.02l-0.01-0.07c-0.05-0.36-0.46-3.83-0.51-4.21C9.56,9.56,9.5,9.17,9.62,9.08c0.13-0.1,0.47,0.01,0.58,0.05c0.66,0.21,3.93,1.35,4.95,1.86c0.03,0.02,0.06,0.03,0.1,0.04c0.15,0.06,0.35,0.15,0.35,0.39C15.6,11.65,15.42,11.76,15.28,11.85z"></path></g></svg>
+                </div>
+                <span class="guide-entry-text">YouTube Kids</span>
+            </a>
+        </div>
+
+        <div class="guide-footer">
+            <div class="guide-footer-links">
+                <a href="/about">Información</a>
+                <a href="/press">Prensa</a>
+                <a href="/copyright">Derechos de autor</a>
+                <a href="/creators">Creadores</a>
+                <a href="/ads">Publicidad</a>
             </div>
-        </header>
-        <nav class="sidebar">
-            <div class="sidebar-link">
-                <img src="icons/home.svg">
-                <div>Home</div>
+            <div class="guide-footer-links">
+                <a href="/t/terms">Términos</a>
+                <a href="/t/privacy">Privacidad</a>
+                <a href="/howyoutubeworks">Cómo funciona</a>
             </div>
-            <div class="sidebar-link">
-                <img src="icons/explore.svg">
-                <div>Explore</div>
+            <p class="guide-copyright">© 2025 Google LLC YouTube</p>
+        </div>
+
+        <div class="guide-section" style="border-top: 1px solid #e0e0e0;">
+            <a href="/account" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M12.844 1h-1.687a2 2 0 00-1.962 1.616 3 3 0 01-3.92 2.263 2 2 0 00-2.38.891l-.842 1.46a2 2 0 00.417 2.507 3 3 0 010 4.525 2 2 0 00-.417 2.507l.843 1.46a2 2 0 002.38.892 3.001 3.001 0 013.918 2.263A2 2 0 0011.157 23h1.686a2 2 0 001.963-1.615 3.002 3.002 0 013.92-2.263 2 2 0 002.38-.892l.842-1.46a2 2 0 00-.418-2.507 3 3 0 010-4.526 2 2 0 00.418-2.508l-.843-1.46a2 2 0 00-2.38-.891 3 3 0 01-3.919-2.263A2 2 0 0012.844 1Zm-1.767 2.347a6 6 0 00.08-.347h1.687a4.98 4.98 0 002.407 3.37 4.98 4.98 0 004.122.4l.843 1.46A4.98 4.98 0 0018.5 12a4.98 4.98 0 001.716 3.77l-.843 1.46a4.98 4.98 0 00-4.123.4A4.979 4.979 0 0012.843 21h-1.686a4.98 4.98 0 00-2.408-3.371 4.999 4.999 0 00-4.12-.399l-.844-1.46A4.979 4.979 0 005.5 12a4.98 4.98 0 00-1.715-3.77l.842-1.459a4.98 4.98 0 004.123-.399 4.981 4.981 0 002.327-3.025ZM16 12a4 4 0 11-7.999 0 4 4 0 018 0Zm-4 2a2 2 0 100-4 2 2 0 000 4Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Configuración</span>
+            </a>
+            <a href="/reporthistory" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="m4 2.999-.146.073A1.55 1.55 0 003 4.454v16.545a1 1 0 102 0v-6.491a7.26 7.26 0 016.248.115l.752.376a8.94 8.94 0 008 0l.145-.073c.524-.262.855-.797.855-1.382V4.458a1.21 1.21 0 00-1.752-1.083 7.26 7.26 0 01-6.496 0L12 2.999a8.94 8.94 0 00-8 0Zm7.105 1.79v-.002l.752.376A9.26 9.26 0 0019 5.641v7.62a6.95 6.95 0 01-6.105-.052l-.752-.376A9.261 9.261 0 005 12.355v-7.62a6.94 6.94 0 016.105.054Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Historial de denuncias</span>
+            </a>
+            <a href="/" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm0 2a9 9 0 110 18.001A9 9 0 0112 3Zm.5 3h-.483a3.45 3.45 0 00-3.089 1.909l-.323.644a1 1 0 001.79.894l.322-.643a1.46 1.46 0 011.3-.804h.483a1.5 1.5 0 01.153 2.992l-.306.016A1.5 1.5 0 0011 12.5v1a1 1 0 002 0v-.535A3.5 3.5 0 0012.5 6Zm-.5 9.75a1.25 1.25 0 100 2.5 1.25 1.25 0 000-2.5Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Ayuda</span>
+            </a>
+            <a href="/" class="guide-entry">
+                <div class="guide-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M19 2H5a4 4 0 00-4 4v10a4 4 0 004 4h2v1.604a1.41 1.41 0 002.095 1.232L14.2 20H19a4 4 0 004-4V6a4 4 0 00-4-4ZM5 4h14a2 2 0 012 2v10a2 2 0 01-2 2h-5.318l-.453.252L9 20.6V18H5a2 2 0 01-2-2V6a2 2 0 012-2Zm7 2a1 1 0 00-1 1v4.5a1 1 0 002 0V7a1 1 0 00-1-1Zm0 7.75a1.25 1.25 0 100 2.5 1.25 1.25 0 000-2.5Z"/></svg>
+                </div>
+                <span class="guide-entry-text">Enviar sugerencias</span>
+            </a>
+        </div>
+    </aside>
+
+    <main>
+        <section class="video-grid">
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <button class="thumbnail-button">
+                        <img class="thumbnail" src="imatges-video/vid1.webp" alt="007FL #6 | PERSEGUIDO | 007 FIRST LIGHT Gameplay Español">
+                        <span class="video-time">1:03:47</span>
+                    </button>
+                </div>
+                <div class="video-info-grid">
+                    <button class="channel-button">
+                        <img class="profile-picture" src="logo-canals/perfil1.jpg" alt="Más Menos Trece">
+                    </button>
+                    <div class="video-info">
+                        <button class="video-title-button">
+                            <p class="video-title">007FL #6 | PERSEGUIDO | 007 FIRST LIGHT Gameplay Español</p>
+                        </button>
+                        <p class="video-author">Más Menos Trece</p>
+                        <p class="video-stats">5,9 K visualizaciones hace 20 horas</p>
+                    </div>
+                </div>
             </div>
-            <div class="sidebar-link">
-                <img src="icons/subscriptions.svg">
-                <div>Subscriptions</div>
+
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <button class="thumbnail-button">
+                        <img class="thumbnail" src="imatges-video/vid2.webp" alt="The Wild Project #329 - Lethal Crysis | Perseguido por espías rusos (Wagner), Su Ritual más duro">
+                        <span class="video-time">4:19:54</span>
+                    </button>
+                </div>
+                <div class="video-info-grid">
+                    <button class="channel-button">
+                        <img class="profile-picture" src="logo-canals/perfil2.jpg" alt="The Wild Project">
+                    </button>
+                    <div class="video-info">
+                        <button class="video-title-button">
+                            <p class="video-title">The Wild Project #329 - Lethal Crysis | Perseguido por espías rusos (Wagner), Su Ritual más duro</p>
+                        </button>
+                        <p class="video-author">The Wild Project <span class="verified-badge">✓</span></p>
+                        <p class="video-stats">3 M de visualizaciones hace 1 año</p>
+                    </div>
+                </div>
             </div>
-            <div class="sidebar-link">
-                <img src="icons/originals.svg">
-                <div>Originals</div>
+
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <button class="thumbnail-button">
+                        <img class="thumbnail" src="imatges-video/vid3.webp" alt="ILLOJUAN PASA MIEDO EN DAYZ MIENTRAS HACE EL EASTEREGG DE NAMALSK">
+                        <span class="video-time">1:36:39</span>
+                    </button>
+                </div>
+                <div class="video-info-grid">
+                    <button class="channel-button">
+                        <img class="profile-picture" src="logo-canals/perfil3.jpg" alt="UN POCO DE ILLOJUAN">
+                    </button>
+                    <div class="video-info">
+                        <button class="video-title-button">
+                            <p class="video-title">ILLOJUAN PASA MIEDO EN DAYZ MIENTRAS HACE EL EASTEREGG DE NAMALSK</p>
+                        </button>
+                        <p class="video-author">UN POCO DE ILLOJUAN <span class="verified-badge">✓</span></p>
+                        <p class="video-stats">179 K de visualizaciones hace 1 año</p>
+                    </div>
+                </div>
             </div>
-            <div class="sidebar-link">
-                <img src="icons/youtube-music.svg">
-                <div>Youtube Music</div>
+
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <button class="thumbnail-button">
+                        <img class="thumbnail" src="imatges-video/vid4.webp" alt="2026 IMSA O'Reilly Auto Parts 4 Hours of Mid-Ohio | Michelin Pilot Challenge | Lexington, Ohio">
+                        <span class="video-time">4:15:46</span>
+                    </button>
+                </div>
+                <div class="video-info-grid">
+                    <button class="channel-button">
+                        <img class="profile-picture" src="logo-canals/perfil4.jpg" alt="IMSA Official">
+                    </button>
+                    <div class="video-info">
+                        <button class="video-title-button">
+                            <p class="video-title">2026 IMSA O'Reilly Auto Parts 4 Hours of Mid-Ohio | Michelin Pilot Challenge | Lexington, Ohio</p>
+                        </button>
+                        <p class="video-author">IMSA Official <span class="verified-badge">✓</span></p>
+                        <p class="video-stats">91 K de visualizaciones hace 22 horas</p>
+                    </div>
+                </div>
             </div>
-            <div class="sidebar-link">
-                <img src="icons/library.svg">
-                <div>Library</div>
+        </section>
+
+        <section class="shorts-section">
+            <div class="shorts-header">
+                <div class="shorts-title">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#f03">
+                        <path d="m19.45,3.88c1.12,1.82.48,4.15-1.42,5.22l-1.32.74.94.41c1.36.58,2.27,1.85,2.35,3.27.08,1.43-.68,2.77-1.97,3.49l-8,4.47c-1.91,1.06-4.35.46-5.48-1.35-1.12-1.82-.48-4.15,1.42-5.22l1.33-.74-.94-.41c-1.36-.58-2.27-1.85-2.35-3.27-.08-1.43.68-2.77,1.97-3.49l8-4.47c1.91-1.06,4.35-.46,5.48,1.35Z"/>
+                        <path d="m10,15l5-3-5-3v6Z" fill="#fff"/>
+                    </svg>
+                    <h2>Shorts</h2>
+                </div>
             </div>
-        </nav>
-        <main>
-            <section class="video-grid">
-                <div class="video-preview">
-                    <div class="thumbnail-row">
-                        <a href="https://www.youtube.com/watch?v=n2RNcPRtAiY" target="_blank" class="video-title-link">
-                            <img class="thumbnail" src="thumbnails/thumbnail-1.webp">
-                        </a>
-                        <div class="video-time">14:20</div>
+            <div class="shorts-grid">
+                <div class="short-card">
+                    <div class="short-link">
+                        <img src="imatge-short/short1.webp" alt="🔪📰 ¿Sabías qué? - ZODIAC |…">
                     </div>
-                    <div class="video-info-grid">
-                        <div class="channel-picture">   
-                            <div class="profile-picture-container">
-                                <a href="https://www.youtube.com/c/mkbhd" target="_blank" class="channel-link">
-                                    <img class="profile-picture" src="channel-pictures/channel-1.jpeg">
-                                </a>
-                                <div class="channel-tooltip">
-                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-1.jpeg">
-                                    <div class="channel-info-tooltip">
-                                        <p class="channel-tooltip-name">Marques Brownlee</p>
-                                        <p class="channel-tooltip-stats">16.6M subscribers</p>
-                                    </div>
-                                </div>
-                            </div>                                                                                  
-                        </div>
-                        <div class="video-info">
-                            <a href="https://www.youtube.com/watch?v=n2RNcPRtAiY" target="_blank" class="video-title-link">
-                                <p class="video-title">Talking Tech and AI with Google CEO Sundar Pichai!</p>
-                            </a>
-                            <div class="tooltip-hover">
-                                <a href="https://www.youtube.com/c/mkbhd" target="_blank" class="channel-link">
-                                    <p class="video-author">Marques Brownlee</p>
-                                </a>                            
-                                <p class="video-stats">3.4M views &#183; 6 months ago</p>
-                            </div>
-                        </div>
+                    <h3>🔪📰 ¿Sabías qué? - ZODIAC |…</h3>
+                    <p class="short-views">41 K de visualizaciones</p>
+                </div>
+
+                <div class="short-card">
+                    <div class="short-link">
+                        <img src="imatge-short/short2.webp" alt="¿QUÉ PASÓ CON DEXTER? 😱😳👀">
+                    </div>
+                    <h3>¿QUÉ PASÓ CON DEXTER? 😱😳👀</h3>
+                    <p class="short-views">360 K de visualizaciones</p>
+                </div>
+
+                <div class="short-card">
+                    <div class="short-link">
+                        <img src="imatge-short/short3.webp" alt="Las barras de Xokas💀🔥">
+                    </div>
+                    <h3>Las barras de Xokas💀🔥</h3>
+                    <p class="short-views">309 K de visualizaciones</p>
+                </div>
+
+                <div class="short-card">
+                    <div class="short-link">
+                        <img src="imatge-short/short4.webp" alt="VES? tarkov con andres">
+                    </div>
+                    <h3>VES? tarkov con andres</h3>
+                    <p class="short-views">8,2 K de visualizaciones</p>
+                </div>
+
+                <div class="short-card">
+                    <div class="short-link">
+                        <img src="imatge-short/short5.webp" alt="Female Jim Parsons Impression: My Big Bang Theory Audition">
+                    </div>
+                    <h3>Female Jim Parsons Impression: My Big Bang Theory Audition</h3>
+                    <p class="short-views">11 M de visualizaciones</p>
+                </div>
+
+                <div class="short-card">
+                    <div class="short-link">
+                        <img src="imatge-short/short6.webp" alt="ILIA TOPURIA LLORA EN EL CORTE De PESO">
+                    </div>
+                    <h3>ILIA TOPURIA LLORA EN EL CORTE De PESO</h3>
+                    <p class="short-views">381 K de visualizaciones</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="video-grid">
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <button class="thumbnail-button">
+                        <img class="thumbnail" src="imatges-video/vid5.webp" alt="TOPURIA BY KO?! UFC Fighters Reveal FINAL PICKS for Ilia Topuria vs Justin Gaethje!">
+                        <span class="video-time">19:36</span>
+                    </button>
+                </div>
+                <div class="video-info-grid">
+                    <button class="channel-button">
+                        <img class="profile-picture" src="logo-canals/channels4_profile.jpg" alt="Combat Opinions">
+                    </button>
+                    <div class="video-info">
+                        <button class="video-title-button">
+                            <p class="video-title">“TOPURIA BY KO?!” UFC Fighters Reveal FINAL PICKS for Ilia Topuria vs Justin Gaethje!</p>
+                        </button>
+                        <p class="video-author">Combat Opinions</p>
+                        <p class="video-stats">828 visualizaciones hace 3 horas</p>
                     </div>
                 </div>
-                <div class="video-preview">
-                    <div class="thumbnail-row">
-                        <a href="https://www.youtube.com/watch?v=mP0RAo9SKZk" target="_blank" class="video-title-link">
-                            <img class="thumbnail" src="thumbnails/thumbnail-2.webp">
-                        </a>                        
-                        <div class="video-time">8:22</div>
-                    </div>
-                    <div class="video-info-grid">
-                        <div class="channel-picture">
-                            <div class="profile-picture-container">
-                                <a href="https://www.youtube.com/c/markiplier" target="_blank" class="channel-link">
-                                    <img class="profile-picture" src="channel-pictures/channel-2.jpeg">
-                                </a>
-                                <div class="channel-tooltip">
-                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-2.jpeg">
-                                    <div class="channel-info-tooltip">
-                                        <p class="channel-tooltip-name">Markiplier</p>
-                                        <p class="channel-tooltip-stats">34.3M subscribers</p>
-                                    </div>
-                                </div>         
-                            </div>
-                        </div>
-                        <div class="video-info">
-                            <a href="https://www.youtube.com/watch?v=mP0RAo9SKZk" target="_blank" class="video-title-link">
-                                <p class="video-title">Try Not to Laugh Challenge #9</p>
-                            </a>
-                            <a href="https://www.youtube.com/c/markiplier" target="_blank" class="channel-link">
-                                <p class="video-author">Markiplier</p>
-                            </a>                            
-                            <p class="video-stats">19M views &#183; 4 years ago</p>
-                        </div>
+            </div>
+
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <button class="thumbnail-button">
+                        <img class="thumbnail" src="imatges-video/vid6.webp" alt="Survival Camping in 12 ft (4 m) of Snow During a Blizzard">
+                        <span class="video-time">22:00</span>
+                    </button>
+                </div>
+                <div class="video-info-grid">
+                    <button class="channel-button">
+                        <img class="profile-picture" src="logo-canals/perfil5.jpg" alt="Outdoor Boys">
+                    </button>
+                    <div class="video-info">
+                        <button class="video-title-button">
+                            <p class="video-title">Survival Camping in 12 ft (4 m) of Snow During a Blizzard</p>
+                        </button>
+                        <p class="video-author">Outdoor Boys</p>
+                        <p class="video-stats">20 M de visualizaciones hace 3 años</p>
                     </div>
                 </div>
-                <div class="video-preview">
-                    <div class="thumbnail-row">
-                        <a href="https://www.youtube.com/watch?v=FgjPQQeTh1w" target="_blank" class="video-title-link">
-                            <img class="thumbnail" src="thumbnails/thumbnail-3.webp">
-                        </a>                        
-                        <div class="video-time">9:13</div>
-                    </div>
-                    <div class="video-info-grid">
-                        <div class="channel-picture">
-                            <div class="profile-picture-container">
-                                <a href="https://www.youtube.com/user/SSSniperWolf" target="_blank" class="channel-link">
-                                    <img class="profile-picture" src="channel-pictures/channel-3.jpeg">
-                                </a>
-                                <div class="channel-tooltip">
-                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-3.jpeg">
-                                    <div class="channel-info-tooltip">
-                                        <p class="channel-tooltip-name">SSSniperWolf</p>
-                                        <p class="channel-tooltip-stats">33.2M subscribers</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="video-info">
-                            <a href="https://www.youtube.com/watch?v=FgjPQQeTh1w" target="_blank" class="video-title-link">
-                                <p class="video-title">Crazy Tik Toks Taken Moments Before DISASTER</p>
-                            </a>
-                            <a href="https://www.youtube.com/user/SSSniperWolf" target="_blank" class="channel-link">
-                                <p class="video-author">SSSniperWolf</p>
-                            </a>                            
-                            <p class="video-stats">12M views &#183; 1 year ago</p>
-                        </div>
+            </div>
+
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <button class="thumbnail-button">
+                        <img class="thumbnail" src="imatges-video/vid7.webp" alt="Brian Cox on how black holes could unlock the mysteries of our universe">
+                        <span class="video-time">12:52</span>
+                    </button>
+                </div>
+                <div class="video-info-grid">
+                    <button class="channel-button">
+                        <img class="profile-picture" src="logo-canals/perfil7.jpg" alt="Big Think">
+                    </button>
+                    <div class="video-info">
+                        <button class="video-title-button">
+                            <p class="video-title">Brian Cox on how black holes could unlock the mysteries of our universe</p>
+                        </button>
+                        <p class="video-author">Big Think <span class="verified-badge">✓</span></p>
+                        <p class="video-stats">4,7 M de visualizaciones hace 2 años</p>
                     </div>
                 </div>
-                <div class="video-preview">
-                    <div class="thumbnail-row">
-                        <a href="https://www.youtube.com/watch?v=094y1Z2wpJg" target="_blank" class="video-title-link">
-                            <img class="thumbnail" src="thumbnails/thumbnail-4.webp">
-                        </a>                        
-                        <div class="video-time">22:09</div>
-                    </div>
-                    <div class="video-info-grid">
-                        <div class="channel-picture">
-                            <div class="profile-picture-container">
-                                <a href="https://www.youtube.com/c/veritasium" target="_blank" class="channel-link">
-                                    <img class="profile-picture" src="channel-pictures/channel-4.jpeg">
-                                </a>
-                                <div class="channel-tooltip">
-                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-4.jpeg">
-                                    <div class="channel-info-tooltip">
-                                        <p class="channel-tooltip-name">Veritasium</p>
-                                        <p class="channel-tooltip-stats">13.3M subscribers</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="video-info">
-                            <a href="https://www.youtube.com/watch?v=094y1Z2wpJg" target="_blank" class="video-title-link">
-                                <p class="video-title">The Simplest Math Problem No One Can Solve - Collatz Conjecture</p>
-                            </a>
-                            <a href="https://www.youtube.com/c/veritasium" target="_blank" class="channel-link">
-                                <p class="video-author">Veritasium</p>
-                            </a>                            
-                            <p class="video-stats">18M views &#183; 4 months ago</p>
-                        </div>
+            </div>
+
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <button class="thumbnail-button">
+                        <img class="thumbnail" src="imatges-video/vid8.webp" alt="PEDÍ TODO el MENÚ de McDONALDS en COREA y ESTO ES INCREIBLE...">
+                        <span class="video-time">23:42</span>
+                    </button>
+                </div>
+                <div class="video-info-grid">
+                    <button class="channel-button">
+                        <img class="profile-picture" src="logo-canals/perfil6.jpg" alt="Esttik Foodie">
+                    </button>
+                    <div class="video-info">
+                        <button class="video-title-button">
+                            <p class="video-title">PEDÍ TODO el MENÚ de McDONALDS en COREA y ESTO ES INCREIBLE...</p>
+                        </button>
+                        <p class="video-author">Esttik Foodie <span class="verified-badge">✓</span></p>
+                        <p class="video-stats">400 K visualizaciones hace 3 días</p>
                     </div>
                 </div>
-                <div class="video-preview">
-                    <div class="thumbnail-row">
-                        <a href="https://www.youtube.com/watch?v=86CQq3pKSUw" target="_blank" class="video-title-link">
-                            <img class="thumbnail" src="thumbnails/thumbnail-5.webp">
-                        </a>                        
-                        <div class="video-time">11:17</div>
-                    </div>
-                    <div class="video-info-grid">
-                        <div class="channel-picture">
-                            <div class="profile-picture-container">
-                                <a href="https://www.youtube.com/c/CSDojo" target="_blank" class="channel-link">
-                                    <img class="profile-picture" src="channel-pictures/channel-5.jpeg">
-                                </a>
-                                <div class="channel-tooltip">
-                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-5.jpeg">
-                                    <div class="channel-info-tooltip">
-                                        <p class="channel-tooltip-name">CS Dojo</p>
-                                        <p class="channel-tooltip-stats">1.89M subscribers</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="video-info">
-                            <a href="https://www.youtube.com/watch?v=86CQq3pKSUw" target="_blank" class="video-title-link">
-                                <p class="video-title">Kadane's Algorithm to Maximum Sum Subarray Problem</p>
-                            </a>
-                            <a href="https://www.youtube.com/c/CSDojo" target="_blank" class="channel-link">
-                                <p class="video-author">CS Dojo</p>
-                            </a>                            
-                            <p class="video-stats">519K views &#183; 5 years ago</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="video-preview">
-                    <div class="thumbnail-row">
-                        <a href="https://www.youtube.com/watch?v=yXWw0_UfSFg" target="_blank" class="video-title-link">
-                            <img class="thumbnail" src="thumbnails/thumbnail-6.webp">
-                        </a>                        
-                        <div class="video-time">19:59</div>
-                    </div>
-                    <div class="video-info-grid">
-                        <div class="channel-picture">
-                            <div class="profile-picture-container">
-                                <a href="https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA" target="_blank" class="channel-link">
-                                    <img class="profile-picture" src="channel-pictures/channel-6.jpeg">
-                                </a>
-                                <div class="channel-tooltip">
-                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-6.jpeg">
-                                    <div class="channel-info-tooltip">
-                                        <p class="channel-tooltip-name">MrBeast</p>
-                                        <p class="channel-tooltip-stats">129M subscribers</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="video-info">
-                            <a href="https://www.youtube.com/watch?v=yXWw0_UfSFg" target="_blank" class="video-title-link">
-                                <p class="video-title">Anything You Can Fit In The Circle I’ll Pay For</p>
-                            </a>
-                            <a href="https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA" target="_blank" class="channel-link">
-                                <p class="video-author">MrBeast</p>
-                            </a>                            
-                            <p class="video-stats">141M views &#183; 1 year ago</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="video-preview">
-                    <div class="thumbnail-row">
-                        <a href="https://www.youtube.com/watch?v=fNVa1qMbF9Y" target="_blank" class="video-title-link">
-                            <img class="thumbnail" src="thumbnails/thumbnail-7.webp">
-                        </a>                        
-                        <div class="video-time">10:13</div>
-                    </div>
-                    <div class="video-info-grid">
-                        <div class="channel-picture">
-                            <div class="profile-picture-container">
-                                <a href="https://www.youtube.com/channel/UCP5tjEmvPItGyLhmjdwP7Ww" target="_blank" class="channel-link">
-                                    <img class="profile-picture" src="channel-pictures/channel-7.jpeg">
-                                </a>
-                                <div class="channel-tooltip">
-                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-7.jpeg">
-                                    <div class="channel-info-tooltip">
-                                        <p class="channel-tooltip-name">RealLifeLore</p>
-                                        <p class="channel-tooltip-stats">6.56M subscribers</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="video-info">
-                            <a href="https://www.youtube.com/watch?v=fNVa1qMbF9Y" target="_blank" class="video-title-link">
-                                <p class="video-title">Why Planes Don't Fly Over Tibet</p>
-                            </a>
-                            <a href="https://www.youtube.com/channel/UCP5tjEmvPItGyLhmjdwP7Ww" target="_blank" class="channel-link">
-                                <p class="video-author">RealLifeLore</p>
-                            </a>                            
-                            <p class="video-stats">6.6M views &#183; 1 year ago</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="video-preview">
-                    <div class="thumbnail-row">
-                        <a href="https://www.youtube.com/watch?v=lFm4EM1juls" target="_blank" class="video-title-link">
-                            <img class="thumbnail" src="thumbnails/thumbnail-8.webp">
-                        </a>                        
-                        <div class="video-time">7:12</div>
-                    </div>
-                    <div class="video-info-grid">
-                        <div class="channel-picture">
-                            <div class="profile-picture-container">
-                                <a href="https://www.youtube.com/channel/UCHAK6CyegY22Zj2GWrcaIxg" target="_blank" class="channel-link">
-                                    <img class="profile-picture" src="channel-pictures/channel-8.jpeg">
-                                </a>
-                                <div class="channel-tooltip">
-                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-8.jpeg">
-                                    <div class="channel-info-tooltip">
-                                        <p class="channel-tooltip-name">Tech Vision</p>
-                                        <p class="channel-tooltip-stats">798K subscribers</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="video-info">
-                            <a href="https://www.youtube.com/watch?v=lFm4EM1juls" target="_blank" class="video-title-link">
-                                <p class="video-title">Inside The World's Biggest Passenger Plane</p>
-                            </a>
-                            <a href="https://www.youtube.com/channel/UCHAK6CyegY22Zj2GWrcaIxg" target="_blank" class="channel-link">
-                                <p class="video-author">Tech Vision</p>
-                            </a>
-                            <p class="video-stats">3.7M views &#183; 10 months ago</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="video-preview">
-                    <div class="thumbnail-row">
-                        <a href="https://www.youtube.com/watch?v=ixmxOlcrlUc" target="_blank" class="video-title-link">
-                            <img class="thumbnail" src="thumbnails/thumbnail-9.webp">
-                        </a>                        
-                        <div class="video-time">13:17</div>
-                    </div>
-                    <div class="video-info-grid">
-                        <div class="channel-picture">
-                            <div class="profile-picture-container">
-                                <a href="https://www.youtube.com/c/OFFICIALTHENXSTUDIOS" target="_blank" class="channel-link">
-                                    <img class="profile-picture" src="channel-pictures/channel-9.jpeg">
-                                </a>
-                                <div class="channel-tooltip">
-                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-9.jpeg">
-                                    <div class="channel-info-tooltip">
-                                        <p class="channel-tooltip-name">ThenX</p>
-                                        <p class="channel-tooltip-stats">7.56M subscribers</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="video-info">
-                            <a href="https://www.youtube.com/watch?v=ixmxOlcrlUc" target="_blank" class="video-title-link">
-                                <p class="video-title">The SECRET to Super Human STRENGTH</p>
-                            </a>
-                            <a href="https://www.youtube.com/c/OFFICIALTHENXSTUDIOS" target="_blank" class="channel-link">
-                                <p class="video-author">ThenX</p>
-                            </a>
-                            <p class="video-stats">20M views &#183; 3 year ago</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="video-preview">
-                    <div class="thumbnail-row">
-                        <a href="https://www.youtube.com/watch?v=R2vXbFp5C9o" target="_blank" class="video-title-link">
-                            <img class="thumbnail" src="thumbnails/thumbnail-10.webp">
-                        </a>                        
-                        <div class="video-time">7:53</div>
-                    </div>
-                    <div class="video-info-grid">
-                        <div class="channel-picture">
-                            <div class="profile-picture-container">
-                                <a href="https://www.youtube.com/user/businessinsider" target="_blank" class="channel-link">
-                                    <img class="profile-picture" src="channel-pictures/channel-10.jpeg">
-                                </a>
-                                <div class="channel-tooltip">
-                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-10.jpeg">
-                                    <div class="channel-info-tooltip">
-                                        <p class="channel-tooltip-name">Business Insider</p>
-                                        <p class="channel-tooltip-stats">7.36M subscribers</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="video-info">
-                            <a href="https://www.youtube.com/watch?v=R2vXbFp5C9o" target="_blank" class="video-title-link">
-                                <p class="video-title">How The World's Largest Cruise Ship Makes 30,000 Meals Every Day</p>
-                            </a>
-                            <a href="https://www.youtube.com/user/businessinsider" target="_blank" class="channel-link">
-                                <p class="video-author">Business Insider</p>
-                            </a>                            
-                            <p class="video-stats">14M views &#183; 1 year ago</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="video-preview">
-                    <div class="thumbnail-row">
-                        <a href="https://www.youtube.com/watch?v=0nZuYyXET3s" target="_blank" class="video-title-link">
-                            <img class="thumbnail" src="thumbnails/thumbnail-11.webp">
-                        </a>                    
-                        <div class="video-time">4:10</div>
-                    </div>
-                    <div class="video-info-grid">
-                        <div class="channel-picture">
-                            <div class="profile-picture-container">
-                                <a href="https://www.youtube.com/c/Destinationtips" target="_blank" class="channel-link">
-                                    <img class="profile-picture" src="channel-pictures/channel-11.jpeg">
-                                </a>
-                                <div class="channel-tooltip">
-                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-11.jpeg">
-                                    <div class="channel-info-tooltip">
-                                        <p class="channel-tooltip-name">Destination Tips</p>
-                                        <p class="channel-tooltip-stats">279K subscribers</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="video-info">
-                            <a href="https://www.youtube.com/watch?v=0nZuYyXET3s" target="_blank" class="video-title-link">
-                                <p class="video-title">Dubai's Crazy Underwater Train and Other Things #Only in Dubai</p>
-                            </a>
-                            <a href="https://www.youtube.com/c/Destinationtips" target="_blank" class="channel-link">
-                                <p class="video-author">Destination Tips</p>
-                            </a>                            
-                            <p class="video-stats">3M views &#183; 1 year ago</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="video-preview">
-                    <div class="thumbnail-row">
-                        <a href="https://www.youtube.com/watch?v=9iMGFqMmUFs" target="_blank" class="video-title-link">
-                            <img class="thumbnail" src="thumbnails/thumbnail-12.webp">
-                        </a>                        
-                        <div class="video-time">4:51</div>
-                    </div>
-                    <div class="video-info-grid">
-                        <div class="channel-picture">
-                            <div class="profile-picture-container">
-                                <a href="https://www.youtube.com/teded" target="_blank" class="channel-link">
-                                    <img class="profile-picture" src="channel-pictures/channel-12.jpeg">
-                                </a>
-                                <div class="channel-tooltip">
-                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-12.jpeg">
-                                    <div class="channel-info-tooltip">
-                                        <p class="channel-tooltip-name">TED-Ed</p>
-                                        <p class="channel-tooltip-stats">18.1M subscribers</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="video-info">
-                            <a href="https://www.youtube.com/watch?v=9iMGFqMmUFs" target="_blank" class="video-title-link">
-                                <p class="video-title">What would happen if you didn’t drink water? - Mia Nacamulli</p>
-                            </a>                        
-                            <a href="https://www.youtube.com/teded" target="_blank" class="channel-link">
-                                <p class="video-author">TED-Ed</p>
-                            </a>                            
-                            <p class="video-stats">12M views &#183; 5 years ago</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </main>
-    </body>
+            </div>
+        </section>
+    </main>
+</body>
 </html>

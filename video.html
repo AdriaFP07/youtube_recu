@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube — Vídeo</title>
+
+    <link rel="stylesheet" href="estils/all.css">
+
+    <link rel="stylesheet" href="estils/estil_video.css">
+</head>
+<body>
+
+    <header class="header" role="banner">
+        <div class="header-start">
+            <button class="guide-button" aria-label="Guía" title="Guía">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M3 6h18v2H3zM3 11h12v2H3zM3 16h18v2H3z"></path></svg>
+            </button>
+            <button class="logo-button" aria-label="YouTube" title="Página de inicio de YouTube">
+                <div class="ytSpecAvatarShapeImageOverlays ytSpecAvatarShapeImage"></div>
+            </button>
+        </div>
+
+        <div class="header-center">
+            <div class="search-container" style="max-width:680px;">
+                <form class="search-form" action="#">
+                    <input class="search-input" type="text" placeholder="Cercar" aria-label="Cercar">
+                </form>
+                <button class="search-btn" aria-label="Cercar">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 0 24 24" width="20"><path d="M11 2a9 9 0 105.641 16.01.966.966 0 00.152.197l3.5 3.5a1 1 0 101.414-1.414l-3.5-3.5a1 1 0 00-.197-.153A8.96 8.96 0 0020 11a9 9 0 00-9-9Zm0 2a7 7 0 110 14 7 7 0 010-14Z"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="header-end">
+            <button class="create-btn" aria-label="Crear">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24" focusable="false" aria-hidden="true">
+                        <path d="M12 3a1 1 0 00-1 1v7H4a1 1 0 000 2h7v7a1 1 0 002 0v-7h7a1 1 0 000-2h-7V4a1 1 0 00-1-1Z"></path>
+                    </svg>
+                    <span>Crear</span>
+                    <div class="tooltip">Crear</div>
+                </button>
+            <button class="notifications-btn" aria-label="Notificaciones" title="Notificaciones">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24" focusable="false" aria-hidden="true">
+                    <path d="M16 19a4 4 0 11-8 0H4.765C3.21 19 2.25 17.304 3.05 15.97l1.806-3.01A1 1 0 005 12.446V8a7 7 0 0114 0v4.446c0 .181.05.36.142.515l1.807 3.01c.8 1.333-.161 3.029-1.716 3.029H16ZM12 3a5 5 0 00-5 5v4.446a3 3 0 01-.428 1.543L4.765 17h14.468l-1.805-3.01A3 3 0 0117 12.445V8a5 5 0 00-5-5Zm-2 16a2 2 0 104 0h-4Z"></path>
+                </svg>
+                <div class="tooltip">Notificaciones</div>
+            </button>
+            <button class="user-menu-btn" aria-label="Compte">
+                <img class="user-avatar" src="logo-canals/my-channel.jpg" alt="Avatar">
+            </button>
+        </div>
+    </header>
+
+    <div class="video-layout">
+
+        <main class="video-main">
+            <div class="video-player">
+                <img class="main-video-img" src="imatges-video/vid8.webp" alt="Video Principal">
+            </div>
+
+            <div class="video-details">
+                <h1 class="video-title-main">PEDÍ TODO el MENÚ de McDONALDS en COREA y ESTO ES INCREIBLE...</h1>
+                
+                <div class="video-metadata">
+                    <div class="video-stats">401 K de visualitzacions • Fa 3 dies</div>
+                    
+                    <div class="video-actions">
+                        <div class="like-dislike-buttons">
+                            <button class="action-btn like-btn" aria-label="M'agrada aquest vídeo">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24">
+                                    <path d="m11.31 2 .392.007c1.824.06 3.61.534 5.223 1.388l.343.189.27.154c.264.152.56.24.863.26l.13.004H20.5a1.5 1.5 0 011.5 1.5V11.5a1.5 1.5 0 01-1.5 1.5h-1.79l-.158.013a1 1 0 00-.723.512l-.064.145-2.987 8.535a1 1 0 01-1.109.656l-1.04-.174a4 4 0 01-3.251-4.783L10 15H5.938a3.664 3.664 0 01-3.576-2.868A3.682 3.682 0 013 9.15l-.02-.088A3.816 3.816 0 014 5.5v-.043l.008-.227a2.86 2.86 0 01.136-.664l.107-.28A3.754 3.754 0 017.705 2h3.605ZM7.705 4c-.755 0-1.425.483-1.663 1.2l-.032.126a.818.818 0 00-.01.131v.872l-.587.586a1.816 1.816 0 00-.524 1.465l.038.23.02.087.21.9-.55.744a1.686 1.686 0 00-.321 1.18l.029.177c.17.76.844 1.302 1.623 1.302H10a2.002 2.002 0 011.956 2.419l-.623 2.904-.034.208a2.002 2.002 0 001.454 2.139l.206.045.21.035 2.708-7.741A3.001 3.001 0 0118.71 11H20V6.002h-1.47c-.696 0-1.38-.183-1.985-.528l-.27-.155-.285-.157A10.002 10.002 0 0011.31 4H7.705Z"/>
+                                </svg>
+                                <span>12 K</span>
+                            </button>
+                            <div class="separator"></div>
+                            <button class="action-btn dislike-btn" aria-label="No m'agrada aquest vídeo">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24">
+                                    <path d="m11.31 2 .392.007c1.824.06 3.61.534 5.223 1.388l.343.189.27.154c.264.152.56.24.863.26l.13.004H20.5a1.5 1.5 0 011.5 1.5V11.5a1.5 1.5 0 01-1.5 1.5h-1.79l-.158.013a1 1 0 00-.723.512l-.064.145-2.987 8.535a1 1 0 01-1.109.656l-1.04-.174a4 4 0 01-3.251-4.783L10 15H5.938a3.664 3.664 0 01-3.576-2.868A3.682 3.682 0 013 9.15l-.02-.088A3.816 3.816 0 014 5.5v-.043l.008-.227a2.86 2.86 0 01.136-.664l.107-.28A3.754 3.754 0 017.705 2h3.605ZM7.705 4c-.755 0-1.425.483-1.663 1.2l-.032.126a.818.818 0 00-.01.131v.872l-.587.586a1.816 1.816 0 00-.524 1.465l.038.23.02.087.21.9-.55.744a1.686 1.686 0 00-.321 1.18l.029.177c.17.76.844 1.302 1.623 1.302H10a2.002 2.002 0 011.956 2.419l-.623 2.904-.034.208a2.002 2.002 0 001.454 2.139l.206.045.21.035 2.708-7.741A3.001 3.001 0 0118.71 11H20V6.002h-1.47c-.696 0-1.38-.183-1.985-.528l-.27-.155-.285-.157A10.002 10.002 0 0011.31 4H7.705Z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        
+                        <button class="action-btn share-btn" aria-label="Compartir">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24">
+                                <path d="M10 3.158V7.51c-5.428.223-8.27 3.75-8.875 11.199-.04.487-.07.975-.09 1.464l-.014.395c-.014.473.578.684.88.32.302-.368.61-.73.925-1.086l.244-.273c1.79-1.967 3-2.677 4.93-2.917a18.011 18.011 0 012-.112v4.346a1 1 0 001.646.763l9.805-8.297 1.55-1.31-1.55-1.31-9.805-8.297A1 1 0 0010 3.158Zm2 6.27v.002-4.116l7.904 6.688L12 18.689v-4.212l-2.023.024c-1.935.022-3.587.17-5.197 1.024a9 9 0 00-1.348.893c.355-1.947.916-3.39 1.63-4.425 1.062-1.541 2.607-2.385 5.02-2.485L12 9.428Z"/>
+                            </svg>
+                            <span>Compartir</span>
+                        </button>
+                        
+                        <button class="action-btn download-btn" aria-label="Descarregar">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24">
+                                <path d="M12 2a1 1 0 00-1 1v11.586l-4.293-4.293a1 1 0 10-1.414 1.414L12 18.414l6.707-6.707a1 1 0 10-1.414-1.414L13 14.586V3a1 1 0 00-1-1Zm7 18H5a1 1 0 000 2h14a1 1 0 000-2Z"/>
+                            </svg>
+                            <span>Descarregar</span>
+                        </button>
+                        
+                        <button class="action-btn thanks-btn" aria-label="Gràcies">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24">
+                                <path d="M16.25 2A6.7 6.7 0 0012 3.509 6.75 6.75 0 001 8.75c0 4.497 2.784 7.818 5.207 9.87a23.498 23.498 0 004.839 3.143l.096.044.03.013.01.005.003.002.002.001c.273-.609.544-1.218.813-1.828 0 0-9-4-9-11.25a4.75 4.75 0 018.932-2.247A1 1 0 0011 7.5v.638c-.357.1-.689.26-.979.49A2.35 2.35 0 009.13 10.5c-.007.424.112.84.342 1.197.21.31.497.563.831.734.546.29 1.23.411 1.693.502.557.109.899.19 1.117.315.086.048.109.082.114.09.004.006.028.045.028.162 0 .024-.008.118-.165.235-.162.122-.5.27-1.09.27-.721 0-1.049-.21-1.181-.323a.6.6 0 01-.142-.168l.005.013.006.014.002.009a.996.996 0 00-1.884.64l.947-.316-.003.001c-.875.292-.939.314-.943.317l.001.003.003.006.004.015.012.032c.045.111.1.218.162.321.146.236.324.444.535.624.357.306.841.566 1.476.702v.605a1 1 0 002 0v-.614c1.29-.289 2.245-1.144 2.245-2.386 0-.44-.103-.852-.327-1.212-.22-.355-.52-.6-.82-.77-.555-.316-1.244-.445-1.719-.539-.567-.111-.915-.185-1.143-.305a.5.5 0 01-.1-.07l-.004-.003-.003-.009a.4.4 0 01-.009-.092c0-.158.053-.244.14-.314.109-.086.341-.19.74-.19.373-.001.73.144.997.404a.996.996 0 001.518-1.286l-.699.58.698-.582v-.001l-.002-.001-.002-.003-.006-.006-.016-.018a2.984 2.984 0 00-.178-.182A3.45 3.45 0 0013 8.154V7.5a1 1 0 00-.933-.997A4.75 4.75 0 0121 8.75C21 16 12 20 12 20l.813 1.827.002-.001.003-.001.01-.005.029-.013.097-.045c.081-.037.191-.09.33-.16a23.5 23.5 0 004.509-2.982C20.216 16.568 23 13.248 23 8.75A6.75 6.75 0 0016.25 2Zm-3.437 19.827L12 20l-.813 1.828.813.36.813-.361Z"/>
+                            </svg>
+                            <span>Gràcies</span>
+                        </button>
+                        
+                        <button class="action-btn save-btn" aria-label="Guardar">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24">
+                                <path d="M19 2H5a2 2 0 00-2 2v16.887c0 1.266 1.382 2.048 2.469 1.399L12 18.366l6.531 3.919c1.087.652 2.469-.131 2.469-1.397V4a2 2 0 00-2-2ZM5 20.233V4h14v16.233l-6.485-3.89-.515-.309-.515.309L5 20.233Z"/>
+                            </svg>
+                            <span>Guardar</span>
+                        </button>
+                        
+                        <button class="action-btn more-btn" aria-label="Més accions">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24">
+                                <path d="M6 10a2 2 0 100 4 2 2 0 000-4Zm6 0a2 2 0 100 4 2 2 0 000-4Zm6 0a2 2 0 100 4 2 2 0 000-4Z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="channel-info">
+                    <img src="logo-canals/perfil6.jpg" alt="Esttik Foodie" class="channel-avatar">
+                    <div class="channel-text">
+                        <p class="channel-name">Esttik Foodie</p>
+                        <p class="subscribers">996 K de subscriptors</p>
+                    </div>
+                    <button class="subscribe-btn">Subscrit</button>
+                </div>
+
+                <div class="video-description">
+                    <p>Hoy pido todo el menu de McDonald en Corea por primera vez.</p>
+                </div>
+            </div>
+        </main>
+
+        <aside class="right-sidebar" aria-label="Recomanacions">
+            <h2>A continuació</h2>
+
+            <div class="recommendations">
+                <a href="#" class="rec-video">
+                    <img src="imatges-video/vid1.webp" alt="007FL #6 | PERSEGUIDO | 007 FIRST LIGHT Gameplay Español">
+                    <div class="rec-text">
+                        <p class="rec-title">007FL #6 | PERSEGUIDO | 007 FIRST LIGHT Gameplay Español</p>
+                        <p class="rec-meta">Más Menos Trece • 5,9 K de visualitzacions</p>
+                    </div>
+                </a>
+
+                <a href="#" class="rec-video">
+                    <img src="imatges-video/vid2.webp" alt="The Wild Project #329 - Lethal Crysis">
+                    <div class="rec-text">
+                        <p class="rec-title">The Wild Project #329 - Lethal Crysis | Perseguido por espías rusos (Wagner), Su Ritual más duro</p>
+                        <p class="rec-meta">The Wild Project • 3 M de visualitzacions</p>
+                    </div>
+                </a>
+
+                <a href="#" class="rec-video">
+                    <img src="imatges-video/vid3.webp" alt="ILLOJUAN PASA MIEDO EN DAYZ MIENTRAS HACE EL EASTEREGG DE NAMALSK">
+                    <div class="rec-text">
+                        <p class="rec-title">ILLOJUAN PASA MIEDO EN DAYZ MIENTRAS HACE EL EASTEREGG DE NAMALSK</p>
+                        <p class="rec-meta">UN POCO DE ILLOJUAN • 179 K de visualitzacions</p>
+                    </div>
+                </a>
+
+                <a href="#" class="rec-video">
+                    <img src="imatges-video/vid4.webp" alt="2026 IMSA O'Reilly Auto Parts 4 Hours of Mid-Ohio | Michelin Pilot Challenge | Lexington, Ohio">
+                    <div class="rec-text">
+                        <p class="rec-title">2026 IMSA O'Reilly Auto Parts 4 Hours of Mid-Ohio | Michelin Pilot Challenge | Lexington, Ohio</p>
+                        <p class="rec-meta">IMSA Official • 91 K de visualitzacions</p>
+                    </div>
+                </a>
+
+                <a href="#" class="rec-video">
+                    <img src="imatges-video/vid5.webp" alt="TOPURIA BY KO?!” UFC Fighters Reveal FINAL PICKS for Ilia Topuria vs Justin Gaethje!">
+                    <div class="rec-text">
+                        <p class="rec-title">“TOPURIA BY KO?!” UFC Fighters Reveal FINAL PICKS for Ilia Topuria vs Justin Gaethje!</p>
+                        <p class="rec-meta">Combat Opinions • 828 visualizaciones</p>
+                    </div>
+                </a>
+
+                <a href="#" class="rec-video">
+                    <img src="imatges-video/vid6.webp" alt="Survival Camping in 12 ft (4 m) of Snow During a Blizzard">
+                    <div class="rec-text">
+                        <p class="rec-title">Survival Camping in 12 ft (4 m) of Snow During a Blizzard</p>
+                        <p class="rec-meta">Outdoor Boys • 20 M de visualitzacions</p>
+                    </div>
+                </a>
+
+                <a href="#" class="rec-video">
+                    <img src="imatges-video/vid7.webp" alt="Brian Cox on how black holes could unlock the mysteries of our universe">
+                    <div class="rec-text">
+                        <p class="rec-title">Brian Cox on how black holes could unlock the mysteries of our universe</p>
+                        <p class="rec-meta">Big Think • 4,7 M de visualitzacions</p>
+                    </div>
+                </a>
+            </div>
+        </aside>
+    </div>
+</body>
+</html>

@@ -1,0 +1,680 @@
+p {
+    font-family: Roboto, Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+body {
+    font-family: Roboto, Arial;
+    margin: 0;
+    padding-top: 80px;
+    padding-left: 96px;
+    padding-right: 24px;
+    background-color: rgb(248, 248, 248);
+    margin-left: 168px;
+}
+
+
+.header {
+    height: 56px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    border-bottom: 1px solid rgb(228, 228, 228);
+    z-index: 100;
+    padding: 0 16px;
+    gap: 16px;
+}
+
+.header-start {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.back-button,
+.guide-button,
+.search-btn,
+.voice-search-btn,
+.create-btn,
+.notifications-btn,
+.user-menu-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+    position: relative;
+    color: #030303;
+}
+
+.back-button:hover,
+.guide-button:hover,
+.search-btn:hover,
+.voice-search-btn:hover,
+.notifications-btn:hover,
+.user-menu-btn:hover {
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+.back-button svg,
+.guide-button svg {
+    width: 24px;
+    height: 24px;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+.logo-link svg {
+    width: 93px;
+    height: 20px;
+    display: block;
+}
+
+.logo-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: 4px;
+}
+
+.logo-button svg {
+    width: 93px;
+    height: 20px;
+    display: block;
+}
+
+.logo-button .ytSpecAvatarShapeImage {
+    height: 28px;
+    width: 93px;
+    display: block;
+    background-image: url("../icons/youtube-logo.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.country-code {
+    font-size: 12px;
+    color: #606060;
+    font-weight: 500;
+}
+
+.header-center {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    max-width: 600px;
+}
+
+.search-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 24px;
+    background-color: #f9f9f9;
+    padding: 2px 8px;
+}
+
+.search-form {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 8px 12px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+.search-btn {
+    padding: 6px 12px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.search-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+.voice-search-btn {
+    padding: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.voice-search-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+.header-end {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.create-btn {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 8px 16px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background-color: #f9f9f9;
+    font-size: 14px;
+    font-weight: 500;
+    color: #030303;
+}
+
+.create-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.create-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+.notifications-btn {
+    padding: 8px;
+}
+
+.notifications-btn svg {
+    width: 24px;
+    height: 24px;
+}
+
+.user-menu-btn {
+    padding: 2px;
+    border-radius: 50%;
+}
+
+.user-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: block;
+}
+
+.tooltip {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    bottom: -32px;
+    opacity: 0;
+    transition: opacity 0.15s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.back-button:hover .tooltip,
+.guide-button:hover .tooltip,
+.voice-search-btn:hover .tooltip,
+.notifications-btn:hover .tooltip,
+.user-menu-btn:hover .tooltip {
+    opacity: 1;
+}
+
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 55px;
+    background-color: white;
+    width: 240px;
+    z-index: 200;
+    padding-top: 13px;
+}
+
+.sidebar-link {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    cursor: pointer;
+    padding: 8px 24px;
+}
+
+.sidebar-link:hover {
+    background-color: rgb(235, 235, 235);
+}
+
+.sidebar-link img {
+    height: 24px;
+    margin-right: 24px;
+}
+
+.sidebar-link div {
+    font-family: Roboto, Arial;
+    font-size: 14px;
+}
+
+
+.guide {
+    width: 240px;
+    background-color: white;
+    border-right: 1px solid #e0e0e0;
+    overflow-y: auto;
+    padding: 12px 0;
+    font-family: Roboto, Arial, sans-serif;
+    position: fixed;
+    left: 0;
+    top: 56px;
+    height: calc(100vh - 56px);
+    z-index: 99;
+}
+
+.guide-section {
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.guide-section:last-child {
+    border-bottom: none;
+}
+
+.guide-section-title {
+    padding: 12px 24px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #606060;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.guide-entry {
+    display: flex;
+    align-items: center;
+    padding: 10px 24px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    text-decoration: none;
+    color: #030303;
+    font-size: 14px;
+}
+
+.guide-entry:hover {
+    background-color: #f0f0f0;
+}
+
+.guide a {
+    pointer-events: none;
+    cursor: default;
+}
+
+.guide-entry.active {
+    background-color: #f0f0f0;
+    border-left: 4px solid #065fd4;
+    padding-left: 20px;
+}
+
+.guide-icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.guide-icon svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}
+
+.guide-entry-text {
+    flex: 1;
+}
+
+.guide-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    background-color: #dc2c2c;
+    color: white;
+    border-radius: 50%;
+    font-size: 10px;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+.guide-footer {
+    padding: 16px 24px;
+    border-top: 1px solid #e0e0e0;
+    font-size: 11px;
+    color: #606060;
+}
+
+.guide-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.guide-footer-links a {
+    color: #606060;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+.guide-footer-links a:hover {
+    color: #030303;
+}
+
+.guide-copyright {
+    font-size: 10px;
+    color: #999;
+}
+
+
+.filter-chips-container {
+    display: flex;
+    gap: 8px;
+    padding: 12px 16px;
+    background-color: rgb(248, 248, 248);
+    border-bottom: 1px solid #e0e0e0;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.filter-chips-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.filter-chips-container::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.filter-chips-container::-webkit-scrollbar-thumb {
+    background-color: #cccccc;
+    border-radius: 4px;
+}
+
+.filter-chip {
+    padding: 8px 16px;
+    background-color: #f0f0f0;
+    color: #030303;
+    border: 1px solid #d3d3d3;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+    font-family: 'Roboto', sans-serif;
+}
+
+.filter-chip:hover {
+    background-color: #e0e0e0;
+    border-color: #b3b3b3;
+}
+
+.filter-chip.active {
+    background-color: #030303;
+    color: #ffffff;
+    border-color: #030303;
+}
+
+.filter-chip.active:hover {
+    background-color: #1a1a1a;
+}
+
+
+.video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 12px;
+    row-gap: 16px;
+    margin-bottom: 8px;
+}
+
+.video-title {
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.video-stats,
+.video-author {
+    font-size: 14px;
+}
+
+.thumbnail {
+    width: 100%;
+}
+
+.thumbnail-row {
+    margin-bottom: 8px;
+    position: relative;
+}
+
+.thumbnail-button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: block;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.video-preview {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.video-title-button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+}
+
+.channel-button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: block;
+}
+
+.video-time {
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px;
+    border-radius: 2px;
+    background-color: rgba(0,0,0,0.8);
+    color: white;
+    position: absolute;
+    bottom: 10px;
+    right: 8px;
+}
+
+.video-info-grid {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+
+.profile-picture {
+    width: 36px;
+    border-radius: 50px;
+}
+
+.video-title-link,
+.channel-link {
+    text-decoration: none;
+    color: #e6e6e6;
+}
+
+.video-title {
+    margin-top: 0;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-bottom: 8px;
+    color: #030303;
+}
+
+.video-author,
+.video-stats {
+    font-size: 12px;
+    color: #9a9a9a;
+}
+
+.video-author {
+    margin-bottom: 4px;
+}
+
+.thumbnail:hover,
+.profile-picture:hover,
+.video-title:hover,
+.video-author:hover {
+    cursor: pointer;
+}
+
+.profile-picture-container {
+    position: relative;
+    display: inline-block;
+}
+
+.verified-badge {
+    font-size: 14px;
+    color: #65a6ff;
+    margin-left: 4px;
+}
+
+.shorts-section {
+    margin-top: 16px;
+    padding: 0 0 40px 0;
+}
+
+.shorts-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    padding: 0 0;
+}
+
+.shorts-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.shorts-title svg {
+    width: 32px;
+    height: 32px;
+}
+
+.shorts-title h2 {
+    font-size: 28px;
+    font-weight: 500;
+    margin: 0;
+    color: #030303;
+}
+
+.shorts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+    gap: 16px;
+}
+
+.short-card {
+    border-radius: 12px;
+    overflow: hidden;
+    background: #141414;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.short-card:hover {
+    box-shadow: none;
+    transform: none;
+}
+
+.short-link {
+    display: block;
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 0;
+    cursor: default;
+}
+
+.short-link img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.short-card h3 {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0 12px 6px 12px;
+    padding: 0;
+    line-height: 18px;
+    color: #e6e6e6;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.short-views {
+    font-size: 12px;
+    color: #9a9a9a;
+    margin: 0 12px 12px 12px;
+    padding: 0;
+}
